@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusTask - Produtividade Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <div class="header-top">
+                <h1>Focus<span>Task</span></h1>
+                <button id="theme-toggle" class="icon-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            
+            <div class="progress-wrapper">
+                <div class="progress-info">
+                    <span>Progresso Diário</span>
+                    <span id="progress-percentage">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <form id="todo-form" class="input-group">
+                <input type="text" id="todo-input" placeholder="O que vamos fazer?" required autocomplete="off">
+                <select id="category-select">
+                    <option value="trabalho">Trabalho</option>
+                    <option value="estudo">Estudo</option>
+                    <option value="pessoal">Pessoal</option>
+                </select>
+                <button type="submit" class="add-btn">OK</button>
+            </form>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="pending">Pendentes</button>
+                <button class="filter-btn" data-filter="completed">Concluídas</button>
+            </div>
+
+            <ul id="todo-list" class="task-list"></ul>
+        </main>
+
+        <footer>
+            <p id="stats-text">Você tem 0 tarefas pendentes.</p>
+            <button id="clear-completed" class="link-btn">Limpar concluídas</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
